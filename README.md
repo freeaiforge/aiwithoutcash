@@ -1,2 +1,8 @@
-# aiwithoutcash
-Free AI tools — zero investment, open-source. Get Sponsors for Pro features.
+# ZeroInvestAI
+
+Free AI tools — zero investment.
+
+## Run locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
